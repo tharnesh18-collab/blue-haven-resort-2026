@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Room Reservation - Blue Haven Resort</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf5ff;
+            margin: 0;
+        }
+
+        header {
+            background-color: #003b64;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #0077b6;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #aaa;
+        }
+
+        h2 {
+            text-align: center;
+            color: #003b64;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            margin-top: 25px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #003b64;
+        }
+
+        footer {
+            background-color: #003b64;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>BLUE HAVEN RESORT</h1>
+    <p>Room Reservation Form</p>
+</header>
+
+<nav>
+    <a href="index.html">← Back to Homepage</a>
+</nav>
+
+<div class="container">
+
+    <h2>Book Your Stay</h2>
+
+    <p style="text-align:center;">
+        Please complete the form below to reserve your room.
+    </p>
+
+    <form onsubmit="alert('Thank you! Your reservation request has been submitted.'); return false;">
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Check-in Date:</label>
+        <input type="date" required>
+
+        <label>Check-out Date:</label>
+        <input type="date" required>
+
+        <label>Number of Guests:</label>
+        <select required>
+            <option value="">Select guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>More than 5 Guests</option>
+        </select>
+
+        <label>Select Room Type:</label>
+        <select required>
+            <option value="">Choose a room</option>
+            <option>Deluxe Room - RM250/Night</option>
+            <option>Premium Suite - RM400/Night</option>
+            <option>Family Room - RM500/Night</option>
+        </select>
+
+        <label>Special Requests:</label>
+        <textarea rows="4" placeholder="Any special requests?"></textarea>
+
+        <button type="submit">
+            SUBMIT RESERVATION
+        </button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Blue Haven Resort</p>
+    <p>Thank you for choosing us!</p>
+</footer>
+
+</body>
+</html>
